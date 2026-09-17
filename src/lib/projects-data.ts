@@ -1,6 +1,16 @@
 export const projectsData = {
     web: [
       {
+        titleKey: "projects.web.truefence.title",
+        descriptionKey: "projects.web.truefence.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmu5r5016guwn07mz59vallzc",
+        imageHint: "True Fence",
+        demoLink: "https://truefenceau.com/",
+        technologies: [
+          { name: "WordPress", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" },
+        ],
+      },
+      {
         titleKey: "projects.web.salonderechazados.title",
         descriptionKey: "projects.web.salonderechazados.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmo3hwy0nhks507n5trrkycq0",

@@ -152,7 +152,10 @@
   },
   "projects": {
     "web": {
-      "salonderechazados": {
+      "truefence": {
+        "title": "True Fence",
+        "description": "Treu Fence offers high-quality solutions for homes, businesses, and security throughout New South Wales. Its team of fencing experts in Australia ensures exceptional durability, security, and a modern aesthetic in every project."
+      },"salonderechazados": {
         "title": "Salón de Rechazados",
         "description": "Salón de Rechazados is a space for those who feel cinema in a deeper and more personal way. It explores the lasting impact a film leaves behind, moving away from technical critiques and box-office rankings."
       },

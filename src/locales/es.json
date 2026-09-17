@@ -152,7 +152,10 @@
   },
   "projects": {
     "web": {
-      "salonderechazados": {
+      "truefence": {
+        "title": "True Fence",
+        "description": "Treu Fence ofrece soluciones de alta calidad para viviendas, comercios y seguridad en toda Nueva Gales del Sur. Su equipo de expertos en cerramientos en Australia garantiza una durabilidad excepcional, seguridad y una estética moderna en cada proyecto."
+      },"salonderechazados": {
         "title": "Salón de Rechazados",
         "description": "Salón de Rechazados nace como un espacio para quienes sienten el cine de una manera más profunda y personal, ¿qué te deja una película después de verla? Evitando reseñas técnicas y listados de las películas más taquilleras."
       },
