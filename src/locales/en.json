@@ -1,3 +1,4 @@
+
 {
   "localeCode": "en-US",
   "nav": {
@@ -62,14 +63,14 @@
   "aboutPage": {
     "name": "Miguel Burgos",
     "initials": "MA",
-    "role": "Software Eng. Student & Web Developer",
+    "role": "Software Dev. Technologist | Student of Software Eng. and Multimedia Design",
     "headerAlt": "Abstract network of interconnected nodes, representing technology and software development.",
     "messageButton": "Message me",
     "aboutTitle": "About Me",
     "seeMore": "See more",
     "seeLess": "See less",
-    "fullAboutText": "I am currently studying Software Engineering at Fundación Universitaria Compensar, where I am deepening my knowledge in software architecture, agile methodologies, and development patterns. I am also a technician in Marketing and Sales, with experience in administrative tasks, customer service, and sales, which gives me a broad vision of business needs. I’m passionate about art and technology, and I have independently developed skills in design and multimedia production. My goal is to combine my technical knowledge with my communication skills to develop useful and well-thought-out projects that truly respond to people's needs.",
-    "shortAboutText": "I am currently pursuing a degree in Software Engineering...",
+    "fullAboutText": "Software Development Technologist, Software Engineering and Multimedia Design student. I have solid experience in responsive web development using React, Angular, Node, and WordPress. My profile integrates UX/UI prototyping in Figma and Adobe XD, Quality Assurance (QA), SEO, and digital marketing. I complement my technical training with skills in video editing, graphic design, and content creation, combined with a commercial foundation in Marketing and Sales. This combination allows me to not only build robust technical solutions but also deeply understand the communication and business needs of each project.",
+    "shortAboutText": "Software Development Technologist and Software Engineering student...",
     "showAllCertificates": "Show all certificates",
     "form": {
         "name": "Name",
@@ -87,8 +88,15 @@
         "degree": "Software Engineering",
         "institution": "Fundación Universitaria Compensar",
         "date": "Aug. 2022 - Present",
-        "fullDescription": "Algorithms||Databases||Data Structures||Object Oriented Programming||Software Testing||Front-End Web Software Development||User Interfaces||Back-End Web Software Development||Native Mobile Application Development||Mechanical Physics||Multivariable Calculus||Cloud Solutions Development||Software Requirements||Hybrid Mobile Application Development||Software Design Patterns and Information Security.",
-        "shortDescription": "Algorithms, Databases, Data Structures, Object..."
+        "fullDescription": "Web and Mobile Development||Software Architecture||Requirements Management||Cloud Solutions||Quality Assurance and Agile Methodologies||Algorithms||Databases||Data Structures||Object Oriented Programming||User Interfaces.",
+        "shortDescription": "Web/Mobile dev, architecture, cloud, QA..."
+    },
+    "education_sena": {
+        "degree": "Multimedia Designer Technologist",
+        "institution": "SENA",
+        "date": "Jul. 2025 - Present",
+        "fullDescription": "2D/3D Animations||Motion graphics||Video recording and editing||Audiovisual editing||Digital illustrations and graphic elements.",
+        "shortDescription": "2D/3D animations, motion graphics, video..."
     },
     "education2": {
         "degree": "Technician in Marketing and Sales",
@@ -107,13 +115,21 @@
         "role_commercial": "Content & Social Media Specialist",
         "company_commercial": "Todo a un Click",
         "date_commercial": "May 2020 - Dec 2021",
-        "fullDescription_commercial": "Develop and manage engaging and relevant content for digital platforms, including blogs, social media, and emails, aligned with brand identity.||Plan and execute strategies to increase reach and engagement on social media, adapting content to each platform (Instagram, Facebook, Twitter, LinkedIn, etc.).||Optimize content to improve search engine visibility and attract organic traffic, using relevant keywords and search trends.||Monitor performance metrics of social media and content, making adjustments based on results and trends.",
-        "shortDescription_commercial": "Develop and manage engaging and relevant content...",
+        "fullDescription_commercial": "Manage digital channels and social media, creating and updating content for blogs, social networks, and email, aligned with brand identity.||Plan and execute strategies to increase reach and engagement.||Optimize content for search engines using keywords and search trends.||Monitor performance metrics and adjust strategies.",
+        "shortDescription_commercial": "Digital channel management and content strategies...",
         "role_dev": "Junior Programmer",
         "company_dev": "Todo a un Click",
         "date_dev": "Jan. 2022 - May. 2025",
-        "fullDescription_dev": "Creating mockups in Figma / Adobe Xd for websites.||Converting designs from Figma / Adobe XD into responsive and accessible websites with Wordpress, Node, and React.||Optimizing websites for speed, accessibility, and SEO.||Troubleshooting, debugging, and optimizing existing codebases.||Participating in the development of code test plans, quality assurance testing, tracking, and issue resolution.||Developing digital marketing campaigns via email and social media.||Recording and classifying incidents and requests.",
-        "shortDescription_dev": "Creating mockups in Figma / Adobe Xd for websites..."
+        "fullDescription_dev": "WordPress Administration (Webmaster).||Design and implementation of Figma/Adobe XD mockups to responsive sites with WordPress, Node, React and Angular.||Front-end component development (HTML, CSS, JS).||SEO, performance, and accessibility optimization.||QA: Execution of test plans and issue tracking.||Email marketing campaign management.",
+        "shortDescription_dev": "WordPress Admin, React, Angular, Figma and QA..."
+    },
+    "personal_projects": {
+        "title": "Personal Projects",
+        "sdr_role": "Digital Manager",
+        "sdr_company": "Salón de Rechazados",
+        "sdr_date": "Feb. 2026 - Present",
+        "sdr_fullDescription": "Total administration of the Instagram channel.||Content planning and production about cinema.||Video editing (rhythm and audiovisual narrative).||Design of carousels and graphic pieces (consistent branding).||Copywriting oriented to community interaction.",
+        "sdr_shortDescription": "Community management, video editing and design..."
     }
   },
   "contactForm": {

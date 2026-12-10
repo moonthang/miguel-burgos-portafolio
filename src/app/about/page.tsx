@@ -60,8 +60,13 @@ async function getRecentPosts(locale: string): Promise<Post[]> {
         }
       }
     `;
-    const { posts } = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
-    return posts;
+    try {
+      const data = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
+      return data?.posts || [];
+    } catch (error) {
+      console.error("Failed to fetch recent posts in About Page:", error);
+      return [];
+    }
 }
 
 const ExpandableText = ({ text, shortText }: { text: string; shortText: string; }) => {
@@ -115,7 +120,10 @@ export default function AboutPage() {
         getRecentPosts(locale).then(posts => {
             setFeaturedPosts(posts);
             setLoadingPosts(false);
-        }).catch(console.error);
+        }).catch(() => {
+            setFeaturedPosts([]);
+            setLoadingPosts(false);
+        });
     }, [language]);
 
     const myEmail = 'masbmiguelburgos@gmail.com';
@@ -139,6 +147,7 @@ export default function AboutPage() {
     }, [t, language]);
 
     const truncateText = (text: string, wordLimit: number) => {
+        if (!text) return '';
         const words = text.split(' ');
         if (words.length > wordLimit) {
             return words.slice(0, wordLimit).join(' ') + '...';
@@ -226,7 +235,7 @@ export default function AboutPage() {
                                         </CardContent>
                                     </Card>
                                 ))
-                            ) : (
+                            ) : featuredPosts.length > 0 ? (
                                 featuredPosts.map((post) => (
                                     <Card key={post.slug} className="overflow-hidden group flex flex-col h-full">
                                         <Link href={`/blog/${post.slug}`} className="block">
@@ -262,6 +271,10 @@ export default function AboutPage() {
                                         </CardContent>
                                     </Card>
                                 ))
+                            ) : (
+                              <div className="col-span-full text-center py-6 text-muted-foreground">
+                                No se encontraron publicaciones destacadas.
+                              </div>
                             )}
                             </div>
                         </CardContent>
@@ -319,6 +332,20 @@ export default function AboutPage() {
                         <ul className="space-y-6">
                             <li className="flex items-start gap-4">
                                 <div className="relative w-10 h-10 flex-shrink-0">
+                                    <Image src="https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxhyinu03dsv07n2swfpg8bq" alt="SENA logo" fill style={{objectFit: 'contain'}} data-ai-hint="institute logo" />
+                                </div>
+                                <div className="flex-grow">
+                                    <p className="font-semibold">{t('aboutPage.education_sena.degree')}</p>
+                                    <p className="text-sm text-muted-foreground">{t('aboutPage.education_sena.institution')}</p>
+                                    <p className="text-xs text-muted-foreground flex items-center gap-1.5 mt-1"><Calendar className="w-3 h-3" /> {t('aboutPage.education_sena.date')}</p>
+                                    <ExpandableText
+                                        text={t('aboutPage.education_sena.fullDescription')}
+                                        shortText={t('aboutPage.education_sena.shortDescription')}
+                                    />
+                                </div>
+                            </li>
+                            <li className="flex items-start gap-4">
+                                <div className="relative w-10 h-10 flex-shrink-0">
                                     <Image src="https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/output=format:jpg/resize=width:48,height:48,fit:crop/cmddjq3de0w9w07ljlzjrpsb4" alt={t('aboutPage.education.institution')} fill style={{objectFit: 'contain'}} data-ai-hint="university logo" />
                                 </div>
                                 <div className="flex-grow">
@@ -357,7 +384,24 @@ export default function AboutPage() {
                         </CardTitle>
                     </CardHeader>
                     <CardContent>
-                        <ul className="space-y-6">
+                        <ul className="space-y-8">
+                            <li className="flex items-start gap-4">
+                                <div className="relative w-10 h-10 flex-shrink-0">
+                                    <Image src="https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxhyiapb3sio07lohpdz4fnl" alt="Salón de Rechazados logo" fill style={{objectFit: 'contain'}} className="rounded-md" data-ai-hint="project logo" />
+                                </div>
+                                <div className="flex-grow">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-semibold">{t('aboutPage.personal_projects.sdr_role')}</p>
+                                        <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-accent text-accent-foreground font-medium uppercase tracking-wider">{t('aboutPage.personal_projects.title')}</span>
+                                    </div>
+                                    <p className="text-sm text-muted-foreground">{t('aboutPage.personal_projects.sdr_company')}</p>
+                                    <p className="text-xs text-muted-foreground flex items-center gap-1.5 mt-1"><Calendar className="w-3 h-3" /> {t('aboutPage.personal_projects.sdr_date')}</p>
+                                    <ExpandableText
+                                        text={t('aboutPage.personal_projects.sdr_fullDescription')}
+                                        shortText={t('aboutPage.personal_projects.sdr_shortDescription')}
+                                    />
+                                </div>
+                            </li>
                             <li className="flex items-start gap-4">
                                  <Image src="https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/output=format:jpg/resize=width:164,height:164,fit:crop/cmdrlexvmhz0t07n5p35hpydk" alt="Todo a un Click logo" width={40} height={40} className="rounded-md" data-ai-hint="company logo" />
                                 <div className="flex-grow">

@@ -56,8 +56,13 @@ async function getRecentPosts(locale: string): Promise<Post[]> {
         }
       }
     `;
-    const { posts } = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
-    return posts;
+    try {
+      const data = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
+      return data?.posts || [];
+    } catch (error) {
+      console.error("Hygraph fetch error on Home Page:", error);
+      return [];
+    }
 }
 
 
@@ -80,7 +85,10 @@ const MainContent = () => {
         getRecentPosts(locale).then(posts => {
             setFeaturedPosts(posts);
             setLoadingPosts(false);
-        }).catch(console.error);
+        }).catch(() => {
+            setFeaturedPosts([]);
+            setLoadingPosts(false);
+        });
     }, [language]);
 
     const certificatesCount = allCertificates.length;
@@ -110,6 +118,7 @@ const MainContent = () => {
     }, [t]);
     
     const truncateText = (text: string, wordLimit: number) => {
+        if (!text) return '';
         const words = text.split(' ');
         if (words.length > wordLimit) {
             return words.slice(0, wordLimit).join(' ') + '...';
@@ -150,10 +159,10 @@ const MainContent = () => {
                             <div className={`p-3 rounded-full ${stat.color}`}>
                                 <stat.icon className="h-6 w-6" />
                             </div>
-                            <p className="text-2xl font-bold flex items-baseline gap-1.5">
+                            <div className="text-2xl font-bold flex items-baseline gap-1.5">
                                 <AnimatedCounter value={stat.value} />
                                 {stat.unitKey && <span className="text-sm font-medium text-muted-foreground">{t(`main.careerStatItems.${stat.unitKey}`)}</span>}
-                            </p>
+                            </div>
                         </div>
                         <p className="text-sm text-muted-foreground mt-2">{t(`main.careerStatItems.${stat.labelKey}`)}</p>
                     </div>
@@ -203,7 +212,7 @@ const MainContent = () => {
                                 </CardContent>
                             </Card>
                         ))
-                    ) : (
+                    ) : featuredPosts.length > 0 ? (
                         featuredPosts.map((item) => (
                             <Card key={item.slug} className="overflow-hidden group flex flex-col h-full">
                                 <Link href={`/blog/${item.slug}`} className="block">
@@ -241,6 +250,10 @@ const MainContent = () => {
                                 </CardContent>
                             </Card>
                         ))
+                    ) : (
+                      <div className="col-span-full text-center py-6 text-muted-foreground">
+                        No hay publicaciones destacadas disponibles.
+                      </div>
                     )}
                     </div>
                 </CardContent>

@@ -1,3 +1,4 @@
+
 {
   "localeCode": "es-ES",
   "nav": {
@@ -62,14 +63,14 @@
   "aboutPage": {
     "name": "Miguel Burgos",
     "initials": "MA",
-    "role": "Estudiante de Ing. de Software y Desarrollador Web",
+    "role": "Tecnólogo en Desarrollo de Software | Estudiante de Ing. de Software y Diseño Multimedia",
     "headerAlt": "Red abstracta de nodos interconectados, representando tecnología y desarrollo de software.",
     "messageButton": "Escríbeme",
     "aboutTitle": "Sobre Mí",
     "seeMore": "Ver más",
     "seeLess": "Ver menos",
-    "fullAboutText": "Actualmente, estoy estudiando Ingeniería de Software en la Fundación Universitaria Compensar, donde profundizo en arquitectura de software, metodologías ágiles y patrones de desarrollo. También soy técnico en Mercadeo y Ventas, con experiencia en labores administrativas, atención al cliente y ventas, lo que me da una visión amplia de las necesidades del negocio. Me apasiona el arte y la tecnología, y de forma autodidacta he aprendido diseño y producción multimedia. Mi objetivo es combinar mis conocimientos técnicos con mis habilidades de comunicación para desarrollar proyectos útiles y bien pensados, que realmente respondan a las necesidades de las personas.",
-    "shortAboutText": "Actualmente, estoy cursando la carrera de Ingeniería de Software...",
+    "fullAboutText": "Tecnólogo en Desarrollo de Software, estudiante de Ingeniería de Software y de Diseño Multimedia. Cuento con experiencia sólida en desarrollo web responsivo utilizando React, Angular, Node y WordPress. Mi perfil integra el prototipado UX/UI en Figma y Adobe XD, pruebas de calidad (QA), SEO y marketing digital. Complemento mi formación técnica con habilidades en edición de video, diseño gráfico y creación de contenido, sumado a una base comercial en Mercadeo y Ventas. Esta combinación me permite no solo construir soluciones técnicas robustas, sino también entender profundamente las necesidades comunicativas y de negocio de cada proyecto.",
+    "shortAboutText": "Tecnólogo en Desarrollo de Software y estudiante de Ingeniería...",
     "showAllCertificates": "Mostrar todos los certificados",
     "form": {
         "name": "Nombre",
@@ -87,8 +88,15 @@
         "degree": "Ingeniería de Software",
         "institution": "Fundación Universitaria Compensar",
         "date": "Ago. 2022 - presente",
-        "fullDescription": "Algoritmos||Bases de Datos||Estructuras de Datos||Programación Orientada a Objetos||Pruebas de Software||Desarrollo de Software Web Front - End||Interfaces de Usuario||Desarrollo de Software Web Back-end||Desarrollo de Aplicaciones Móviles Nativas||Física Mecánica||Cálculo Multivariado||Desarrollo de Soluciones Cloud||Requerimientos de Software||Desarrollo de Aplicaciones Móviles Híbridas||Patrones de Diseño de Software y Seguridad de la Información.",
-        "shortDescription": "Algoritmos, Bases de Datos, Estructuras de Datos..."
+        "fullDescription": "Desarrollo web y móvil||Arquitectura de software||Gestión de requerimientos||Soluciones en la nube||Pruebas de calidad y metodologías ágiles||Algoritmos||Bases de Datos||Estructuras de Datos||Programación Orientada a Objetos||Interfaces de Usuario.",
+        "shortDescription": "Desarrollo web/móvil, arquitectura, cloud..."
+    },
+    "education_sena": {
+        "degree": "Tecnólogo Diseñador Multimedia",
+        "institution": "SENA",
+        "date": "Jul. 2025 - Actualidad",
+        "fullDescription": "Animaciones 2D/3D||Motion graphics||Grabación y edición de video||Montaje audiovisual||Ilustraciones digitales y elementos gráficos.",
+        "shortDescription": "Animaciones 2D/3D, motion graphics, video..."
     },
     "education2": {
       "degree": "Técnico en Mercadeo y Ventas",
@@ -107,13 +115,21 @@
         "role_commercial": "Especialista en contenido y redes sociales",
         "company_commercial": "Todo a un Click",
         "date_commercial": "May. 2020 - Dic. 2021",
-        "fullDescription_commercial": "Desarrollar y gestionar contenido atractivo y relevante para plataformas digitales, incluyendo blogs, redes sociales, y correos electrónicos, alineado con la identidad de marca.||Planificar y ejecutar estrategias para aumentar el alcance y el compromiso en redes sociales, adaptando el contenido a cada plataforma (Instagram, Facebook, Twitter, LinkedIn, etc.).||Optimizar el contenido para mejorar la visibilidad en buscadores y atraer tráfico orgánico, utilizando palabras clave y tendencias de búsqueda relevantes.||Monitorizar métricas de rendimiento de redes sociales y contenido, realizando ajustes según los resultados y tendencias.",
-        "shortDescription_commercial": "Desarrollar y gestionar contenido atractivo y relevante...",
+        "fullDescription_commercial": "Gestionar canales digitales y redes sociales, creando y actualizando contenido para blogs, redes y correo electrónico, alineado con la identidad de marca.||Planificar y ejecutar estrategias para aumentar el alcance y la interacción.||Optimizar contenido para buscadores mediante palabras clave y tendencias de búsqueda.||Monitorear métricas de rendimiento y ajustar las estrategias.",
+        "shortDescription_commercial": "Gestión de canales digitales y estrategias de contenido...",
         "role_dev": "Programador Junior",
         "company_dev": "Todo a un Click",
         "date_dev": "Ene. 2022 - May. 2025",
-        "fullDescription_dev": "Creación de mockups en Figma / Adobe Xd de sitios web.||Convertir diseños de Figma / Adobe XD en sitios web receptivos y accesible con Wordpress, Node y React.||Optimizar sitios web para velocidad, accesibilidad y SEO.||Solución de problemas, depuración y optimización de las bases de código existentes.||Participación en el desarrollo de planes de prueba de código, pruebas de control de calidad, seguimiento y resolución de problemas.||Elaborar campañas de marketing digital por correo electrónico y redes sociales.||Registro y clasificación de Incidentes y solicitudes.",
-        "shortDescription_dev": "Creación de mockups en Figma / Adobe Xd de sitios web..."
+        "fullDescription_dev": "Administración de sitios WordPress (Webmaster).||Diseño e implementación de mockups en Figma/Adobe XD a sitios responsivos con WordPress, Node, React y Angular.||Desarrollo de componentes front-end (HTML, CSS, JS).||Optimización SEO, rendimiento y accesibilidad.||QA: Ejecución de planes de prueba y seguimiento de incidencias.||Gestión de campañas de email marketing.",
+        "shortDescription_dev": "Administración WordPress, React, Angular, Figma y QA..."
+    },
+    "personal_projects": {
+        "title": "Proyectos Personales",
+        "sdr_role": "Gestor Digital",
+        "sdr_company": "Salón de Rechazados",
+        "sdr_date": "Feb. 2026 - Actualidad",
+        "sdr_fullDescription": "Administración total del canal de Instagram.||Planeación y producción de contenido sobre cine.||Edición de video (ritmo y narrativa audiovisual).||Diseño de carruseles y piezas gráficas (branding coherente).||Copywriting orientado a la interacción comunitaria.",
+        "sdr_shortDescription": "Gestión de comunidad, edición de video y diseño..."
     }
   },
   "contactForm": {
@@ -165,7 +181,7 @@
       },
       "futdraft": {
         "title": "1vs1 FutDraft",
-        "description": "Aplicación web interactiva diseñada para que los aficionados al fútbol puedan crear, visualizar y compartir alineaciones del FPC. Este proyecto, desarrollado como parte de mi portafolio, demuestra la capacidad de construir una aplicación full-stack moderna, interactiva y escalable."
+        "description": "Aplicación web interactiva diseñada para que los aficionados al fútbol puedan crear, visualizar y compartir alineaciones del FPC. Este proyecto, desarrollado como parte de mi portafolio, demuestra la capacidad de construir una aplicación full-stack moderna, interactiva y scalables."
       },
       "petlink": {
         "title": "Pet Link",

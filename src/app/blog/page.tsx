@@ -38,8 +38,13 @@ async function getBlogPosts(locale: string): Promise<Post[]> {
       }
     }
   `;
-  const { posts } = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
-  return posts;
+  try {
+    const data = await fetchHygraph<{ posts: Post[] }>(query, {}, [locale, 'en']);
+    return data?.posts || [];
+  } catch (error) {
+    console.error("Failed to fetch blog posts:", error);
+    return [];
+  }
 }
 
 const POSTS_PER_PAGE = 9;
@@ -57,6 +62,9 @@ export default function BlogPage() {
       setAllPosts(posts);
       setLoading(false);
       setCurrentPage(1);
+    }).catch(() => {
+      setAllPosts([]);
+      setLoading(false);
     });
   }, [language]);
   
@@ -122,12 +130,12 @@ export default function BlogPage() {
                         ))}
                     </div>
                 </div>
-            ) : featuredPost && (
+            ) : featuredPost ? (
                 <div className="space-y-8">
                     <Link href={`/blog/${featuredPost.slug}`} className="block">
                       <Card className="overflow-hidden group relative shadow-lg transition-all duration-300 hover:shadow-xl h-[350px]">
                         <Image
-                          src={featuredPost.coverImage.url}
+                          src={featuredPost.coverImage?.url || 'https://picsum.photos/seed/blog/800/400'}
                           alt={featuredPost.title}
                           fill
                           style={{objectFit: 'cover'}}
@@ -161,7 +169,7 @@ export default function BlogPage() {
                           <Link href={`/blog/${post.slug}`} className="block">
                             <div className="relative aspect-video bg-muted">
                               <Image
-                                src={post.coverImage.url}
+                                src={post.coverImage?.url || 'https://picsum.photos/seed/blog-thumb/400/300'}
                                 alt={post.title}
                                 fill
                                 style={{objectFit: 'cover'}}
@@ -214,6 +222,10 @@ export default function BlogPage() {
                       </div>
                     )}
                 </div>
+            ) : (
+              <div className="text-center py-10">
+                <p className="text-muted-foreground">No se encontraron publicaciones.</p>
+              </div>
             )}
         </CardContent>
       </Card>

@@ -229,8 +229,8 @@ const SidebarContent = () => {
     const pathname = usePathname();
 
     const cvLinks = {
-        en: 'https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmoac8ntoexuo07n35xthcka3',
-        es: 'https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmoac8nyiexuv07n3g2x2mcfy',
+        en: 'https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxhxpigi1tsy07loxl5aw8i5',
+        es: 'https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxhxpikt1de307n2ow7918fe',
     };
 
     const cvLink = language === 'en' ? cvLinks.en : cvLinks.es;
