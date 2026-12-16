@@ -29,7 +29,8 @@ export function ProjectVideoModal({ isOpen, onOpenChange, videoUrl, title }: Pro
         return `https://www.youtube.com/embed/${videoId}`;
     }
 
-    const embedUrl = getYouTubeEmbedUrl(videoUrl);
+    const youtubeEmbedUrl = getYouTubeEmbedUrl(videoUrl);
+    const isDirectVideo = videoUrl.includes(".mp4") || videoUrl.includes(".webm") || videoUrl.includes(".ogg") || videoUrl.includes("graphassets.com");
 
     return (
         <Dialog open={isOpen} onOpenChange={onOpenChange}>
@@ -38,10 +39,10 @@ export function ProjectVideoModal({ isOpen, onOpenChange, videoUrl, title }: Pro
                     <DialogTitle>{title}</DialogTitle>
                 </DialogHeader>
                 <div className="p-4">
-                   {embedUrl ? (
+                   {youtubeEmbedUrl ? (
                         <div className="relative aspect-video w-full">
                             <iframe
-                                src={embedUrl}
+                                src={youtubeEmbedUrl}
                                 title={title}
                                 frameBorder="0"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -49,9 +50,19 @@ export function ProjectVideoModal({ isOpen, onOpenChange, videoUrl, title }: Pro
                                 className="absolute top-0 left-0 w-full h-full rounded-md"
                             ></iframe>
                         </div>
+                   ) : isDirectVideo ? (
+                        <div className="relative aspect-video w-full">
+                            <video 
+                                src={videoUrl} 
+                                controls 
+                                className="absolute top-0 left-0 w-full h-full rounded-md object-contain bg-black"
+                            >
+                                Tu navegador no soporta el elemento de video.
+                            </video>
+                        </div>
                    ) : (
                         <div className="text-center h-96 flex items-center justify-center">
-                            <p>Se ha introducido una URL de YouTube no válida.</p>
+                            <p>Se ha introducido una URL de video no válida o no soportada.</p>
                         </div>
                    )}
                 </div>

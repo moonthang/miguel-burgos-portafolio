@@ -1,4 +1,3 @@
-
 {
   "localeCode": "en-US",
   "nav": {
@@ -9,7 +8,7 @@
     "blog": "Blog"
   },
   "sidebar": {
-    "role": "Web Developer",
+    "role": "Web Developer / Multimedia",
     "resume": "Resume",
     "darkMode": "Dark Mode",
     "language": "Language",
@@ -39,8 +38,8 @@
     "expertiseItems": {
       "webDevelopment": "Web Development",
       "webDevelopmentDescription": "Specializing in creating dynamic and responsive web applications. My experience covers both frontend, with technologies like React and Next.js, and backend, developing robust APIs and services.",
-      "graphicDesign": "Graphic Design",
-      "graphicDesignDescription": "Creating visual identities, attractive graphic materials, and motion graphics. I use tools like Photoshop and After Effects to design logos, animations, and other visual elements that communicate effectively.",
+      "graphicDesign": "Graphic Design & Motion Graphics",
+      "graphicDesignDescription": "Creating visual identities, attractive graphic materials, and motion graphics. I use tools like Photoshop, Premiere Pro and After Effects to design logos, animations and high-impact audiovisual montages.",
       "digitalMarketing": "Digital Marketing",
       "digitalMarketingDescription": "Experience in digital marketing strategies, including SEO, content management, and social media campaigns to improve online presence and attract potential clients.",
       "uiUxDesign": "UI / UX Design",
@@ -52,8 +51,8 @@
         "title": "My Services",
         "webDevelopment": "Web Development",
         "webDevelopmentServiceDescription": "Creating dynamic, responsive, and high-performance web applications tailored to your needs.",
-        "graphicDesign": "Graphic Design",
-        "graphicDesignServiceDescription": "Designing attractive visual identities and graphic materials that effectively communicate your message.",
+        "graphicDesign": "Graphic Design & Video",
+        "graphicDesignServiceDescription": "Designing attractive visual identities, motion graphics, and video editing that effectively communicate your message.",
         "digitalMarketing": "Marketing Digital",
         "digitalMarketingServiceDescription": "Implementing SEO strategies and content management to improve your online presence."
     },
@@ -115,7 +114,7 @@
         "role_commercial": "Content & Social Media Specialist",
         "company_commercial": "Todo a un Click",
         "date_commercial": "May 2020 - Dec 2021",
-        "fullDescription_commercial": "Manage digital channels and social media, creating and updating content for blogs, social networks, and email, aligned with brand identity.||Plan and execute strategies to increase reach and engagement.||Optimize content for search engines using keywords and search trends.||Monitor performance metrics and adjust strategies.",
+        "fullDescription_commercial": "Manage digital channels and social media, creating and updating content for blogs, social networks, and email, aligned with brand identity.||Plan and execute strategies to increase reach and engagement.||Optimize content for search engines using keywords and search trends.||Monitor performance metrics and adjust strategies according to results, identifying growth opportunities.",
         "shortDescription_commercial": "Digital channel management and content strategies...",
         "role_dev": "Junior Programmer",
         "company_dev": "Todo a un Click",
@@ -215,6 +214,10 @@
         }
     },
     "graphic": {
+      "sdrIntro": {
+        "title": "YouTube Intro - Salón de Rechazados",
+        "description": "Intro design for the Salón de Rechazados YouTube channel, using motion graphics to strengthen the visual and narrative identity of the project."
+      },
       "toshiro": {
         "title": "Toshiro Sushi Carousel",
         "description": "Promotional carousel designed for the social media of Toshiro, a sushi restaurant, highlighting its star products and brand identity."
@@ -245,6 +248,10 @@
       }
     },
     "uiux": {
+      "libromenor": {
+        "title": "Libro Menor",
+        "description": "Mobile accounting application designed for small businesses that buy and sell on credit. It replaces the use of Excel by allowing simple registration of operations, calculating utility margins in real time, and managing client portfolios with automatic expiration warnings. Includes key performance indicators such as break-even point and sales by product."
+      },
       "smarthome": {
         "title": "SmartHome Dashboard Mockup",
         "description": "Company that enables users to monitor and control their homes' energy efficiency, perimeter security, and environmental comfort (lighting and climate) in real time, transforming complex sensor data into actionable insights to reduce environmental impact and improve quality of life."

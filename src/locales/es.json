@@ -1,4 +1,3 @@
-
 {
   "localeCode": "es-ES",
   "nav": {
@@ -9,7 +8,7 @@
     "blog": "Blog"
   },
   "sidebar": {
-    "role": "Desarrollador Web",
+    "role": "Desarrollador Web / Multimedia",
     "resume": "Currículum",
     "darkMode": "Modo Oscuro",
     "language": "Idioma",
@@ -39,8 +38,8 @@
     "expertiseItems": {
       "webDevelopment": "Desarrollo Web",
       "webDevelopmentDescription": "Especializado en la creación de aplicaciones web dinámicas y responsivas. Mi experiencia abarca tanto el frontend, con tecnologías como React y Next.js, como el backend, desarrollando APIs y servicios robustos.",
-      "graphicDesign": "Diseño Gráfico",
-      "graphicDesignDescription": "Creación de identidades visuales, material gráfico atractivo y motion graphics. Utilizo herramientas como Photoshop y After Effects para diseñar logos, animaciones y otros elementos visuales que comuniquen de manera efectiva.",
+      "graphicDesign": "Diseño Gráfico & Motion Graphics",
+      "graphicDesignDescription": "Creación de identidades visuales, material gráfico atractivo y motion graphics. Utilizo herramientas como Photoshop, Premiere Pro y After Effects para diseñar logos, animaciones y montajes audiovisuales de alto impacto.",
       "digitalMarketing": "Marketing Digital",
       "digitalMarketingDescription": "Experiencia en estrategias de marketing digital, incluyendo SEO, gestión de contenidos y campañas en redes sociales para mejorar la presencia online y atraer a potenciales clientes.",
       "uiUxDesign": "Diseño UI / UX",
@@ -52,8 +51,8 @@
         "title": "Mis Servicios",
         "webDevelopment": "Desarrollo Web",
         "webDevelopmentServiceDescription": "Creación de aplicaciones web dinámicas, responsivas y de alto rendimiento adaptadas a tus necesidades.",
-        "graphicDesign": "Diseño Gráfico",
-        "graphicDesignServiceDescription": "Diseño de identidades visuales y material gráfico atractivo que comuniquen tu mensaje de manera efectiva.",
+        "graphicDesign": "Diseño Gráfico & Video",
+        "graphicDesignServiceDescription": "Diseño de identidades visuales, motion graphics y edición de video que comuniquen tu mensaje de manera efectiva.",
         "digitalMarketing": "Marketing Digital",
         "digitalMarketingServiceDescription": "Implementación de estrategias SEO y gestión de contenidos para mejorar tu presencia online."
     },
@@ -115,7 +114,7 @@
         "role_commercial": "Especialista en contenido y redes sociales",
         "company_commercial": "Todo a un Click",
         "date_commercial": "May. 2020 - Dic. 2021",
-        "fullDescription_commercial": "Gestionar canales digitales y redes sociales, creando y actualizando contenido para blogs, redes y correo electrónico, alineado con la identidad de marca.||Planificar y ejecutar estrategias para aumentar el alcance y la interacción.||Optimizar contenido para buscadores mediante palabras clave y tendencias de búsqueda.||Monitorear métricas de rendimiento y ajustar las estrategias.",
+        "fullDescription_commercial": "Gestionar canales digitales y redes sociales, creando y actualizando contenido para blogs, redes y correo electrónico, alineado con la identidad de marca.||Planificar y ejecutar estrategias para aumentar el alcance y la interacción.||Optimizar contenido para buscadores mediante palabras clave y tendencias de búsqueda.||Monitorear métricas de rendimiento y ajustar las estrategias según los resultados, identificando oportunidades de crecimiento.",
         "shortDescription_commercial": "Gestión de canales digitales y estrategias de contenido...",
         "role_dev": "Programador Junior",
         "company_dev": "Todo a un Click",
@@ -215,6 +214,10 @@
         }
     },
     "graphic": {
+      "sdrIntro": {
+        "title": "Intro YouTube - Salón de Rechazados",
+        "description": "Diseño de introducción para el canal de YouTube de Salón de Rechazados, utilizando motion graphics para fortalecer la identidad visual y narrativa del proyecto."
+      },
       "toshiro": {
         "title": "Carrusel Toshiro Sushi",
         "description": "Carrusel promocional diseñado para las redes sociales de Toshiro, un restaurante de sushi, destacando sus productos estrella y su identidad de marca."
@@ -245,6 +248,10 @@
       }
     },
     "uiux": {
+      "libromenor": {
+        "title": "Libro Menor",
+        "description": "Aplicación móvil de contabilidad diseñada para pequeños negocios que compran y venden a crédito. Reemplaza el uso de Excel permitiendo registrar operaciones, calcular márgenes de utilidad en tiempo real y gestionar la cartera de clientes con avisos automáticos de vencimiento. Incluye indicadores clave de rendimiento como punto de equilibrio y ventas por producto."
+      },
       "smarthome": {
         "title": "Mockup Dashboard SmartHome",
         "description": "Empresa que permite a los usuarios monitorear y controlar en tiempo real la eficiencia energética, la seguridad perimetral y el confort ambiental (iluminación y clima) de sus hogares, transformando datos complejos de sensores en información accionable para reducir el impacto ambiental y mejorar la calidad de vida."

@@ -16,7 +16,7 @@ export const projectsData = {
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmo3hwy0nhks507n5trrkycq0",
         imageHint: "cinema community site",
         repoLink: "https://github.com/moonthang/SalonDeRechazados",
-        demoLink: "https://salon-de-rechazados.vercel.app/",
+        demoLink: "https://salon- de-rechazados.vercel.app/",
         technologies: [
           { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
           { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
@@ -170,6 +170,18 @@ export const projectsData = {
     ],
     graphic: [
       {
+        titleKey: "projects.graphic.sdrIntro.title",
+        descriptionKey: "projects.graphic.sdrIntro.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxqcurdiaas907n7ixvv6e0m",
+        imageHint: "SDR YouTube Intro",
+        videoUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxqcvgp0af0r07n7zskxrt6s",
+        technologies: [
+          { name: "Premiere Pro", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" },
+          { name: "After Effects", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" },
+          { name: "Photoshop", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" },
+        ],
+      },
+      {
         titleKey: "projects.graphic.sdr.title",
         descriptionKey: "projects.graphic.sdr.description",
         imageUrl: "https://us-west-2.graphassets.com/cmnqecy34054e08lsedmvdfa0/cmoc5vwntxvjz07n12pizmrwf",
@@ -212,6 +224,30 @@ export const projectsData = {
         ],
       },
       {
+        titleKey: "projects.web.yuwelongo.title",
+        descriptionKey: "projects.web.yuwelongo.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmidrhe5gyo4n08lpr964yctk",
+        imageHint: "Motion Graphics and Video Editing",
+        videoUrl: "https://youtu.be/OxFrey1TGNg",
+        technologies: [
+          { name: "Premiere Pro", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" },
+          { name: "After Effects", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" },
+          { name: "Photoshop", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" },
+        ],
+      },
+      {
+        titleKey: "projects.mobile.nexwork.title",
+        descriptionKey: "projects.mobile.nexwork.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmidq6itwxa8j08lpibikdgv6",
+        imageHint: "App Promo and Motion Graphics",
+        videoUrl: "https://youtu.be/qYXkySccLR0",
+        technologies: [
+          { name: "Premiere Pro", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" },
+          { name: "After Effects", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-plain.svg" },
+          { name: "Photoshop", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" },
+        ],
+      },
+      {
         titleKey: "projects.graphic.pendonTauck.title",
         descriptionKey: "projects.graphic.pendonTauck.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbj089la0oy07mvwozts5y7",
@@ -251,7 +287,7 @@ export const projectsData = {
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkz13ad7n07mvk51opjpy",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkyxuad7807mv29k62cvd",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkyuvaevx07lqva8boucf",
-          "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkys7aevq07lqk5q748fy",
+          "https://us-west-2.graphassets.com/cmpbjkys7aevq07lqk5q748fy",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkyq0ad7107mv0cqvfvq9",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkyncad6u07mvqnbd1n9p",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjkyjvaevb07lqr9osoqxx",
@@ -311,6 +347,16 @@ export const projectsData = {
       },
     ],
     ui_ux: [
+      {
+        titleKey: "projects.uiux.libromenor.title",
+        descriptionKey: "projects.uiux.libromenor.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxqrw3fur35o07myo3gmw7t8",
+        imageHint: "Libro Menor app mockup",
+        figmaEmbedUrl: "https://embed.figma.com/proto/3gA0Z07Sfl0B7Tasvy5MDd/Libro-Menor?node-id=1-2&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&embed-host=share",
+        technologies: [
+          { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+        ],
+      },
       {
         titleKey: "projects.uiux.smarthome.title",
         descriptionKey: "projects.uiux.smarthome.description",
