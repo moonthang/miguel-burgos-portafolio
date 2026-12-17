@@ -1,3 +1,4 @@
+
 {
   "localeCode": "es-ES",
   "nav": {
@@ -249,7 +250,7 @@
     },
     "uiux": {
       "libromenor": {
-        "title": "Libro Menor",
+        "title": "Libro Menor - Mockup App",
         "description": "Aplicación móvil de contabilidad diseñada para pequeños negocios que compran y venden a crédito. Reemplaza el uso de Excel permitiendo registrar operaciones, calcular márgenes de utilidad en tiempo real y gestionar la cartera de clientes con avisos automáticos de vencimiento. Incluye indicadores clave de rendimiento como punto de equilibrio y ventas por producto."
       },
       "smarthome": {
@@ -263,6 +264,10 @@
       "FlowSync":{
         "title":"FlowSync Ladingpage Mockup",
         "description":"Es una plataforma de gestión de flotas y última milla basada en inteligencia artificial."
+      },
+      "aurae": {
+        "title": "Auraé - Mockup Ecommerce",
+        "description": "AURAÉ es una experiencia de comercio electrónico de maquillaje y cuidado de la piel de lujo moderno y minimalista. El lenguaje de diseño combina un generoso espacio en blanco editorial con neutros cálidos y delicados acentos rosados para evocar una belleza radiante y sin esfuerzo. Cada superficie se siente tranquila, táctil y despejada, poniendo la fotografía del producto, las muestras de color y la guía editorial de cuidado de la piel en el centro de la experiencia."
       }
     }
   },

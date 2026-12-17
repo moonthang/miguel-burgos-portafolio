@@ -1,3 +1,4 @@
+
 export const projectsData = {
     web: [
       {
@@ -16,7 +17,7 @@ export const projectsData = {
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmo3hwy0nhks507n5trrkycq0",
         imageHint: "cinema community site",
         repoLink: "https://github.com/moonthang/SalonDeRechazados",
-        demoLink: "https://salon- de-rechazados.vercel.app/",
+        demoLink: "https://salon-de-rechazados.vercel.app/",
         technologies: [
           { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
           { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
@@ -348,6 +349,16 @@ export const projectsData = {
     ],
     ui_ux: [
       {
+        titleKey: "projects.uiux.aurae.title",
+        descriptionKey: "projects.uiux.aurae.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxs3hf1amncd07n2awxuqo65",
+        imageHint: "Aurae ecommerce mockup",
+        figmaEmbedUrl: "https://embed.figma.com/proto/A5bdiKFrsHGQQvpSAlX3oI/AURA%C3%89?node-id=6-4030&scaling=scale-down-width&content-scaling=fixed&embed-host=share",
+        technologies: [
+          { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+        ],
+      },
+      {
         titleKey: "projects.uiux.libromenor.title",
         descriptionKey: "projects.uiux.libromenor.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxqrw3fur35o07myo3gmw7t8",
@@ -386,6 +397,6 @@ export const projectsData = {
         technologies: [
           { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
         ],
-      },
+      }
     ],
   };

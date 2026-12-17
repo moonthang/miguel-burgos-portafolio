@@ -1,3 +1,4 @@
+
 {
   "localeCode": "en-US",
   "nav": {
@@ -124,7 +125,7 @@
     },
     "personal_projects": {
         "title": "Personal Projects",
-        "sdr_role": "Digital Manager",
+        "sdr_role": "Gestor Digital",
         "sdr_company": "Salón de Rechazados",
         "sdr_date": "Feb. 2026 - Present",
         "sdr_fullDescription": "Total administration of the Instagram channel.||Content planning and production about cinema.||Video editing (rhythm and audiovisual narrative).||Design of carousels and graphic pieces (consistent branding).||Copywriting oriented to community interaction.",
@@ -249,7 +250,7 @@
     },
     "uiux": {
       "libromenor": {
-        "title": "Libro Menor",
+        "title": "Libro Menor - Mockup App",
         "description": "Mobile accounting application designed for small businesses that buy and sell on credit. It replaces the use of Excel by allowing simple registration of operations, calculating utility margins in real time, and managing client portfolios with automatic expiration warnings. Includes key performance indicators such as break-even point and sales by product."
       },
       "smarthome": {
@@ -263,6 +264,10 @@
       "FlowSync":{
         "title":"FlowSync Ladingpage Mockup",
         "description":"It is an AI-powered fleet and last-mile management platform."
+      },
+      "aurae": {
+        "title": "Auraé - Mockup Ecommerce",
+        "description": "AURAÉ is a modern, clean-luxury makeup and skincare-prep e-commerce experience. The design language pairs generous editorial whitespace with warm, skin-flattering neutrals and delicate blush accents to evoke effortless, radiant beauty. Every surface feels calm, tactile, and uncluttered—putting product photography, shade swatches, and editorial skincare guidance at the center of the experience."
       }
     }
   },
