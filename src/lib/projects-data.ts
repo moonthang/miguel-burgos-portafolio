@@ -353,7 +353,7 @@ export const projectsData = {
         descriptionKey: "projects.uiux.aurae.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmxs3hf1amncd07n2awxuqo65",
         imageHint: "Aurae ecommerce mockup",
-        figmaEmbedUrl: "https://embed.figma.com/proto/A5bdiKFrsHGQQvpSAlX3oI/AURA%C3%89?node-id=6-4030&scaling=scale-down-width&content-scaling=fixed&embed-host=share",
+        figmaEmbedUrl: "https://embed.figma.com/proto/A5bdiKFrsHGQQvpSAlX3oI/AURA%C3%89?node-id=5-2&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A2&embed-host=share",
         technologies: [
           { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
         ],
@@ -373,7 +373,7 @@ export const projectsData = {
         descriptionKey: "projects.uiux.smarthome.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmoerfuid3xh007lqe2fgpp9z",
         imageHint: "dashboard mockup smart home",
-        figmaEmbedUrl: "https://embed.figma.com/design/YmXUjCVaAFrzD5lpwf9hx2/SmartHome?node-id=0-1&embed-host=share",
+        figmaEmbedUrl: "https://embed.figma.com/proto/YmXUjCVaAFrzD5lpwf9hx2/SmartHome?node-id=2-769&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share",
         technologies: [
           { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
         ],
@@ -393,7 +393,7 @@ export const projectsData = {
         descriptionKey: "projects.uiux.FlowSync.description",
         imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmobxskjvkto207n1qdauf6ot",
         imageHint: "Ladingpage website mockup FlowSync",
-        figmaEmbedUrl:"https://embed.figma.com/design/Ne8UA6zekcsXQNnCsS7chI/FlowSync?node-id=1-202&embed-host=share",
+        figmaEmbedUrl:"https://embed.figma.com/proto/Ne8UA6zekcsXQNnCsS7chI/FlowSync?node-id=1-2&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share",
         technologies: [
           { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
         ],
