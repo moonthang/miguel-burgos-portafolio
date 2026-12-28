@@ -249,6 +249,10 @@
       }
     },
     "uiux": {
+      "nextalent": {
+        "title": "Mockup LadingPage NexTalent",
+        "description": "NexTalent es una propuesta de diseño para una landing page de una agencia de reclutamiento moderna. El diseño se centra en la eficiencia y la conexión entre el talento humano y las empresas líderes, utilizando una estética profesional, limpia y orientada a la conversión."
+      },
       "libromenor": {
         "title": "Libro Menor - Mockup App",
         "description": "Aplicación móvil de contabilidad diseñada para pequeños negocios que compran y venden a crédito. Reemplaza el uso de Excel permitiendo registrar operaciones, calcular márgenes de utilidad en tiempo real y gestionar la cartera de clientes con avisos automáticos de vencimiento. Incluye indicadores clave de rendimiento como punto de equilibrio y ventas por producto."

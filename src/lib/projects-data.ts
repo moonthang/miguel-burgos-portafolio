@@ -269,7 +269,7 @@ export const projectsData = {
         imageHint: "Historias productos Todo a un Click",
         imageUrls: [
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlihladla07mvnot6kbzk",
-          "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlidradl307mvrtfr1mm8",
+          "https://us-west-2.graphassets.com/cmpbjlidradl307mvrtfr1mm8",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlil8adlh07mvce3y3q4l",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjmwoaagli07lqzkzga7jo",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjmwl4ael907mvbeg6d628",
@@ -348,6 +348,16 @@ export const projectsData = {
       },
     ],
     ui_ux: [
+      {
+        titleKey: "projects.uiux.nextalent.title",
+        descriptionKey: "projects.uiux.nextalent.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmy7mirg2eg3h07n149k56v7i",
+        imageHint: "NexTalent recruitment agency landing page",
+        figmaEmbedUrl: "https://embed.figma.com/proto/2eJyidoSnLh3dpHOFnXbEZ/NexTalent?node-id=1-2&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share",
+        technologies: [
+          { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+        ],
+      },
       {
         titleKey: "projects.uiux.aurae.title",
         descriptionKey: "projects.uiux.aurae.description",
