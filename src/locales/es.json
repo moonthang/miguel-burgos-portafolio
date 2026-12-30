@@ -249,6 +249,10 @@
       }
     },
     "uiux": {
+      "creamhouse": {
+        "title": "CreamHouse Mockup Website",
+        "description": "CreamHouse es una propuesta de diseño para una heladería artesanal que busca transmitir frescura y calidad. El diseño utiliza colores suaves y una interfaz intuitiva para resaltar la variedad de sabores y la experiencia artesanal del producto."
+      },
       "nextalent": {
         "title": "Mockup LadingPage NexTalent",
         "description": "NexTalent es una propuesta de diseño para una landing page de una agencia de reclutamiento moderna. El diseño se centra en la eficiencia y la conexión entre el talento humano y las empresas líderes, utilizando una estética profesional, limpia y orientada a la conversión."

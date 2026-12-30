@@ -278,7 +278,7 @@ export const projectsData = {
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjmwcnagl907lq5bbwhn9e",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlyxtag0407lqslhp2dtg",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlyuzae4s07mv3j0vk89v",
-          "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlys8ae4l07mv0qe6nreu",
+          "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlylys8ae4l07mv0qe6nreu",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlyotafzw07lqt2g7x0zi",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlym4ae4e07mvwocuzvgs",
           "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmpbjlyjpafzp07lqe8v6wpid",
@@ -348,6 +348,16 @@ export const projectsData = {
       },
     ],
     ui_ux: [
+      {
+        titleKey: "projects.uiux.creamhouse.title",
+        descriptionKey: "projects.uiux.creamhouse.description",
+        imageUrl: "https://us-west-2.graphassets.com/cmdc30lgu1tuj06n2dtwpe500/cmy9ipkmvrf5407mxah5kw9nc",
+        imageHint: "CreamHouse ice cream shop mockup",
+        figmaEmbedUrl: "https://embed.figma.com/proto/oumBZWBTYahaBLefveQgUJ/CreamHouse?node-id=1-2&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share",
+        technologies: [
+          { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+        ],
+      },
       {
         titleKey: "projects.uiux.nextalent.title",
         descriptionKey: "projects.uiux.nextalent.description",
